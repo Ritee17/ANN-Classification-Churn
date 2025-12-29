@@ -1,7 +1,12 @@
-```markdown
 # Customer Churn Prediction (ANN Classification Model)
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ann-classification-churn-jvhutc3hhfmgymskrvpb9f.streamlit.app/)
+
 This project implements an **Artificial Neural Network (ANN) Classification Model** to predict customer churn for a bank. By analyzing customer demographics and financial behavior, the model classifies customers as either "Likely to Churn" or "Unlikely to Churn".
+
+## 🔗 Live Demo
+Check out the deployed application here:
+👉 **[Customer Churn Prediction App](https://ann-classification-churn-jvhutc3hhfmgymskrvpb9f.streamlit.app/)**
 
 ## 📌 Project Overview
 Customer churn is a binary classification problem. This project builds a deep learning classifier to predict the probability of a customer leaving the bank based on input features such as credit score, geography, gender, age, and balance.
@@ -25,9 +30,6 @@ Customer churn is a binary classification problem. This project builds a deep le
 ```text
 Churn-Prediction-Project/
 │
-├── venv/                          # Virtual environment (do not track in git)
-│
-├── .gitignore                     # Files to exclude from Git
 ├── README.md                      # Project documentation
 ├── requirements.txt               # List of python libraries needed
 │
@@ -81,7 +83,7 @@ pip install -r requirements.txt
 
 
 
-## 🏃‍♂️ How to Run
+## 🏃‍♂️ How to Run Locally
 
 1. **Train the Classifier:**
 Run the `experiments.ipynb` notebook. This script will:
@@ -117,7 +119,3 @@ The model outputs a probability score.
 
 * **Probability > 0.5:** The customer is **Likely to Churn**.
 * **Probability ≤ 0.5:** The customer is **Unlikely to Churn**.
-
-```
-
-```
